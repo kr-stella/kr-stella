@@ -31,7 +31,9 @@
 - G-SMATT GLOBAL ( 2017.08 ~ 2019.02 )
 > Relocated to a separate but affiliated company due to organizational restructuring.
 
-- Captivision Korea Inc. ( 2019.02 ~ Now )
+- Captivision Korea Inc. ( 2019.02 ~ 2026.02 )
+- EDT ( 2026.04 ~ 2026.05 )
+- AIBIZ ( 2026.05 ~ Now )
 
 <br/>
 
