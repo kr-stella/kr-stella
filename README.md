@@ -2,7 +2,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7&height=92&section=header)
 
 <!-- Header Typing Text -->
-[![Typing](https://readme-typing-svg.demolab.com?font=Alkatra&weight=500&size=48&duration=4000&pause=500&color=2189FF&center=true&vCenter=true&random=true&width=1024&height=72&lines=Welcome+to+Sumin's+GitHub!+%F0%9F%91%8B)](https://git.io/typing-svg)
+[![Typing](https://readme-typing-svg.demolab.com?font=Alkatra&weight=500&size=48&duration=4000&pause=500&color=A371F7&center=true&vCenter=true&random=true&width=1024&height=72&lines=Welcome+to+Sumin's+GitHub!+%F0%9F%91%8B)](https://git.io/typing-svg)
 
 <!-- Contribution Snake -->
 <div align="center">
@@ -136,11 +136,13 @@
 
 <div align="center">
 
-[![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=kr_stella)](https://solved.ac/kr_stella)
+<!-- 가로 합 846px 이하 - 넘으면 두 카드가 위아래로 갈라짐 -->
+<a href="https://solved.ac/kr_stella"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=kr_stella" alt="Solved.ac Profile"/></a>
+<a href="https://github.com/kr-stella"><img src="https://streak-stats.demolab.com?user=kr-stella&card_width=485&card_height=170&border_radius=10&hide_border=true&timezone=Asia/Seoul&background=20,666666,2D2D2D,040202&stroke=A371F7&ring=A371F7&fire=FF8A3D&currStreakNum=FFFFFF&currStreakLabel=FF8A3D&sideNums=FFFFFF&sideLabels=D2C2FB&dates=C9D1D9" alt="Sumin's GitHub Streak"/></a>
 
 </div>
 
-[![Sumin's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kr-stella&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF)](https://github.com/kr-stella?tab=repositories)
+[![Sumin's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kr-stella&bg_color=00000000&hide_border=true&color=A371F7&title_color=A371F7&line=A371F7&point=FF8A3D)](https://github.com/kr-stella?tab=repositories)
 
 <!-- Footer Rect -->
 ![footer](https://capsule-render.vercel.app/api?type=rect&color=0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7&height=48&section=footer)
