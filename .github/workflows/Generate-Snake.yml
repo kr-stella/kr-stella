@@ -1,0 +1,35 @@
+# 프로필 스네이크 — 최근 1년 기여 그래프를 그림으로 만들어 output 브랜치에 올림( 매일 03:17 KST · master push · 수동 )
+name: Generate Snake
+
+on:
+  schedule:
+    - cron: "17 18 * * *"
+  push:
+    branches: [ master ]
+  workflow_dispatch:
+
+# output 브랜치 쓰기 — 이 저장소의 기본 토큰은 읽기 전용이라 빠지면 올리는 단계가 403 으로 실패
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # 외부 액션은 커밋 번호로 고정 — 쓰기 권한이 있는 잡이라 태그가 바뀌어도 다른 코드가 돌지 않게
+      - name: Generate Snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#DA5B0B&color_dots=#ebedf0,#dcc9fd,#c19cfa,#a371f7,#7c3aed
+            dist/github-snake-dark.svg?color_snake=#FF8A3D&color_dots=#21262d,#3d2a66,#5f41a0,#8259d0,#b18cff
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

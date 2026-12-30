@@ -4,6 +4,16 @@
 <!-- Header Typing Text -->
 [![Typing](https://readme-typing-svg.demolab.com?font=Alkatra&weight=500&size=48&duration=4000&pause=500&color=2189FF&center=true&vCenter=true&random=true&width=1024&height=72&lines=Welcome+to+Sumin's+GitHub!+%F0%9F%91%8B)](https://git.io/typing-svg)
 
+<!-- Contribution Snake -->
+<div align="center">
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kr-stella/kr-stella/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/kr-stella/kr-stella/output/github-snake.svg" alt="Contribution Snake" width="100%"/>
+</picture>
+</div>
+
+<br/>
+
 <!-- --- -->
 
 <div align="center">
@@ -28,7 +38,7 @@
 ## 🔨 Technology Stacks
 - **Frontend** :
 <span><img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white"/></span>
-<span><img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white"/></span>
+<span><img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white"/></span>
 <span><img src="https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white"/></span>
 <span><img src="https://img.shields.io/badge/JavaScript-DBAB09?style=flat&logo=javascript&logoColor=white"/></span>
 <span><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/></span>
@@ -96,14 +106,11 @@
 
 <!-- --- -->
 
-[![GitHub Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fkr-stella&count_bg=%23F29494&title_bg=%232F2E2E&icon=github.svg&icon_color=%23FFFFFF&title=GitHub&edge_flat=false)](https://hits.seeyoufarm.com)
+<div align="center">
 
-<!-- &hide=stars,commits,prs,issues,contribs -->
-[![Sumin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kr-stella&theme=radical&count_private=true&hide=stars)](https://github.com/kr-stella?tab=repositories)
+[![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=kr_stella)](https://solved.ac/kr_stella)
 
-[![Sumin's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kr-stella&layout=compact&theme=radical&count-private=true)](https://github.com/kr-stella?tab=repositories)
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=kr_stella)](https://solved.ac/kr_stella)
+</div>
 
 [![Sumin's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kr-stella&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF)](https://github.com/kr-stella?tab=repositories)
 
